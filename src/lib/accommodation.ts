@@ -1,8 +1,8 @@
-import townhouseHero from "@/assets/townhouse-hero.jpg.asset.json";
-import apartmentSquare from "@/assets/apartment-square.jpg.asset.json";
-import apartmentFamily from "@/assets/apartment-family.jpg.asset.json";
-import apartmentKitchen from "@/assets/apartment-kitchen.jpg.asset.json";
-import lusatianLandscape from "@/assets/lusatian-landscape.jpg.asset.json";
+const townhouseHero = "/images/townhouse-hero.jpg";
+const apartmentSquare = "/images/apartment-square.jpg";
+const apartmentFamily = "/images/apartment-family.jpg";
+const apartmentKitchen = "/images/apartment-kitchen.jpg";
+const lusatianLandscape = "/images/lusatian-landscape.jpg";
 
 export const images = {
   townhouse: townhouseHero.url,
